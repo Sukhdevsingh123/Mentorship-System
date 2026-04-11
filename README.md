@@ -65,7 +65,7 @@ mentorship-evaluation-system/
 
 ### 1. Clone Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/Sukhdevsingh123/Mentorship-System
 cd mentorship-evaluation-system
 ```
 
@@ -206,8 +206,8 @@ Frontend runs on: `http://localhost:5173`
 ##  Testing
 
 ### Test Users
-- **Mentor**: sukhdev@example.com / 123456
-- **Student**: savita@example.com / 123456
+- **Mentor**: mentor@example.com / 123456
+- **Student**: student@example.com / 123456
 
 ### Test Features
 1. Register new accounts

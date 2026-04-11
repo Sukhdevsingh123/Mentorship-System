@@ -14,6 +14,7 @@ const StudentDashboard = () => {
     const fetchReviews = async () => {
       try {
         const res = await API.get(`/reviews/${user._id}`);
+        console.log('Fetched reviews:', res.data);
         setReviews(res.data);
       } catch (error) {
         console.error('Error fetching reviews:', error);
@@ -176,8 +177,7 @@ const StudentDashboard = () => {
                       </div>
                       <div>
                         <h3 className="font-medium text-gray-900">Mentor Feedback</h3>
-                        <p className="text-sm text-gray-500">Mentor: {r.
-mentorName}</p>
+                        <p className="text-sm text-gray-500">Mentor: {r.mentorName}</p>
                       </div>
                     </div>
                   </div>
